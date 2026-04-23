@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Welcome to Jesa's Everyday Coffee - My Goals</title>
+<link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;700&display=swap" rel="stylesheet">
+<style>
+
+/* ✅ BACKGROUND GLITTER PINK THEME */
+body::before {
+  content: "";
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-image: 
+    radial-gradient(circle, #ffc0cb 1.5px, transparent 1.5px),
+    radial-gradient(circle, #ff69b4 1.5px, transparent 1.5px);
+  background-size: 45px 45px, 60px 60px;
+  background-position: 0 0, 22px 22px;
+  animation: glitterMove 8s linear infinite;
+  opacity: 0.7;
+  pointer-events: none;
+  z-index: 0;
+}
+
+body {
+background-color:#1a0a14;
+font-family: 'Quicksand', sans-serif;
+text-align: center;
+margin: 0;
+position: relative;
+min-height: 100vh;
+box-shadow: inset 0 0 150px 60px rgba(255, 192, 203, 0.4);
+animation: glowBg 3s infinite alternate ease-in-out;
+}
+
+h1 {
+font-family: 'Quicksand', sans-serif;
+font-weight: bold;
+font-size: 2.8em;
+color:#ffc0cb;
+margin-top: 20px;
+text-shadow: 0 0 15px #ffc0cb, 0 0 30px #ff69b4;
+position: relative;
+z-index: 1;
+}
+
+nav {
+position: relative;
+z-index: 1;
+margin: 20px 0;
+}
+
+nav a {
+text-decoration: none;
+color: #1a0a14;
+font-weight: bold;
+margin: 8px;
+padding: 10px 15px;
+border-radius: 12px;
+background-color: #ffc0cb !important;
+border: 2px solid #ff69b4;
+box-shadow: 0 0 10px #ffc0cb;
+transition: 0.3s;
+}
+
+nav a:hover {
+background-color:#ff69b4 !important;
+color:#ffffff;
+box-shadow: 0 0 15px #ff69b4;
+transform: scale(1.05);
+}
+
+hr {
+border: 1px solid #ff69b4;
+box-shadow: 0 0 10px #ff69b4;
+margin: 20px auto;
+max-width: 90%;
+position: relative;
+z-index: 1;
+}
+
+/* ✅ LAYOUT 2 BOXES LANG */
+.goals-wrapper {
+display: flex;
+justify-content: center;
+gap: 30px;
+flex-wrap: wrap;
+margin: 40px auto;
+position: relative;
+z-index: 1;
+max-width: 1000px;
+}
+
+/* ✅ BOX DESIGN */
+.goal-box {
+background-color:#2d1222 !important;
+border: 3px solid;
+border-radius:20px;
+width: 450px;
+padding:25px;
+animation: cardGlow 1.5s infinite alternate ease-in-out, bounce 1s infinite ease-in-out;
+color: #ffffff;
+}
+
+.goal-box h2 {
+color: #ffc0cb;
+font-size: 2rem;
+margin-bottom: 15px;
+text-shadow: 0 0 15px #ffc0cb;
+}
+
+/* ✅ 2 PICS SA TAAS */
+.pics-container {
+display: flex;
+gap: 10px;
+margin: 10px 0 20px 0;
+}
+
+.pic-box {
+width: 60%;
+}
+
+.pic-title {
+font-size: 19px;
+font-weight: bold;
+color: #ffc0cb;
+margin-bottom: 5px;
+}
+
+.goal-pic {
+width: 100%;
+height: 170px;
+object-fit: cover;
+border-radius: 10px;
+border: 2px solid #ffc0cb;
+}
+
+/* ✅ DESCRIPTION SA BABA */
+.goal-box p, .goal-box li {
+font-size: 16px;
+line-height: 1.7;
+color: #ffffff; 
+text-align: left;
+margin: 8px 0;
+}
+
+.goal-box b {
+color: #ffc0cb;
+font-size: 18px;
+}
+
+/* ✅ KEYFRAMES */
+@keyframes glitterMove {
+  0% { transform: translate(0, 0); }
+  100% { transform: translate(45px, 45px); }
+}
+
+@keyframes glowBg {
+  from { box-shadow: inset 0 0 70px 30px rgba(255, 192, 203, 0.3); }
+  to { box-shadow: inset 0 0 120px 60px rgba(255, 105, 180, 0.5); }
+}
+
+@keyframes cardGlow {
+  0% { box-shadow: 0 0 30px #ffc0cb; }
+  100% { box-shadow: 0 0 50px #ff69b4; }
+}
+
+@keyframes bounce {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-8px); }
+}
+
+</style>
+</head>
+<body>
+
+<h1>My Goals</h1>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="about.html">About Me</a>
+<a href="contact.html">Contact Info</a>
+<a href="goals.html">My Goals</a>
+<a href="environment.html">My Environment</a>
+<a href="future.html">My Future Me</a>
+<a href="street.html">Street Photography</a>
+<a href="logo.html">My Logo</a>
+<a href="ty.html">Thank you</a>
+</nav>
+
+<hr>
+
+<div class="goals-wrapper">
+
+  <!-- BOX 1 -->
+  <div class="goal-box">
+    <h2>My GOALS</h2>
+    
+    <div class="pics-container">
+      <div class="pic-box">
+        <div class="pic-title">As A Student</div>
+        <img src="Student.jpg.jpg"" alt="Student" class="goal-pic">
+      </div>
+      <div class="pic-box">
+        <div class="pic-title"> As A Teacher</div>
+        <img src="teacher.jpg.jpg"" alt="Teacher" class="goal-pic">
+      </div>
+    </div>
+
+    <p><b>My Main Goal
+
+My main goal in life is to become a successful and fulfilled individual who can make a positive impact on others. I am determined to finish my studies and continuously improve my knowledge and skills, not only for my personal growth but also to prepare myself for future opportunities. I aim to build a stable career where I can grow professionally and gain valuable experience.
+In the long run, I dream of starting my own business and becoming financially independent. I want to create a better life for myself and for my family, ensuring that I can support them and give back for all their sacrifices. More than success, I value purpose—I want to use what I learn and achieve to help others and contribute to my community. Through hard work, perseverance, and faith, I believe I can turn my goals into reality.</b></p>
+    <ul>
+      
+
+</div>
+
+</body>
+</html

@@ -1,0 +1,317 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>Welcome to KIK'S SALON - About Me</title>
+<link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;700&display=swap" rel="stylesheet">
+<style>
+
+/* ✅ SAME DESIGN EXACT KOPYA ✅ */
+body::before {
+  content: "";
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-image: 
+    radial-gradient(circle, #ffc0cb 1.5px, transparent 1.5px),
+    radial-gradient(circle, #ffb6c1 1.5px, transparent 1.5px),
+    radial-gradient(circle, #ff69b4 1.5px, transparent 1.5px);
+  background-size: 45px 45px, 60px 60px, 35px 35px;
+  background-position: 0 0, 22px 22px, 12px 12px;
+  animation: glitterMove 8s linear infinite;
+  opacity: 0.7;
+  pointer-events: none;
+  z-index: 0;
+}
+
+body {
+background-color:#1a0a14;
+font-family: 'Quicksand', sans-serif;
+text-align: center;
+margin: 0;
+position: relative;
+min-height: 100vh;
+box-shadow: inset 0 0 150px 60px rgba(255, 192, 203, 0.4), inset 0 0 250px 100px rgba(255, 105, 180, 0.2);
+animation: glowBg 3s infinite alternate ease-in-out;
+}
+
+h1 {
+font-family: 'Quicksand', sans-serif;
+font-weight: bold;
+font-size: 2.5em;
+color:#ffc0cb;
+margin-top: 20px;
+text-shadow: 0 0 15px #ffc0cb, 0 0 30px #ff69b4, 0 0 45px #ff1493;
+position: relative;
+z-index: 1;
+animation: textGlow 2s infinite alternate ease-in-out;
+}
+
+nav {
+position: relative;
+z-index: 1;
+}
+
+nav a {
+text-decoration: none;
+color: #1a0a14;
+font-weight: bold;
+margin: 10px;
+padding: 8px 12px;
+border-radius: 12px;
+background-color: #ffc0cb !important;
+border: 2px solid #ff69b4;
+transition: 0.3s;
+position: relative;
+z-index: 1;
+box-shadow: 0 0 10px #ffc0cb, 0 0 20px #ffb6c1;
+}
+
+nav a:hover {
+background-color:#ff69b4 !important;
+color:#ffffff;
+box-shadow: 0 0 15px #ff69b4,0 0 25px #ff1493;
+transform: scale(1.05);
+}
+
+hr {
+border: 1px solid #ff69b4;
+box-shadow: 0 0 10px #ff69b4, 0 0 20px #ffc0cb;
+margin: 20px auto;
+max-width: 80%;
+position: relative;
+z-index: 1;
+}
+
+/* ✅ LAYOUT 3 BOXES */
+.about-container {
+display: flex;
+justify-content: center;
+gap: 25px;
+margin: 30px auto;
+position: relative;
+z-index: 1;
+flex-wrap: wrap;
+}
+
+/* ✅ BOX DESIGN SAME SA LAHAT */
+.card {
+background-color:#2d1222 !important;
+border: 2px solid #442233;
+border-radius:25px;
+width: 320px;
+padding:20px;
+animation: cardGlow 1.5s infinite alternate ease-in-out, bounce 1s infinite ease-in-out;
+transition: all 0.3s ease;
+color: #e0e0e0;
+position: relative;
+overflow: hidden;
+cursor: pointer;
+}
+
+.card::before {
+  content: '';
+  position: absolute;
+  top: -2px;
+  left: -2px;
+  right: -2px;
+  bottom: -2px;
+  background: linear-gradient(45deg, #ffc0cb, #ff69b4, #ff1493, #ffc0cb);
+  border-radius: 25px;
+  z-index: -1;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.card:hover {
+transform: scale(1.03);
+border-color: transparent;
+box-shadow: 0 0 80px #ff69b4, 0 0 150px #ff1493, 0 0 100px #ff0080;
+}
+
+.card:hover::before {
+  opacity: 1;
+}
+
+.card h2 {
+color: #ffc0cb;
+font-size: 1.5rem;
+margin-bottom: 15px;
+text-shadow: 0 0 10px #ffc0cb, 0 0 20px #ff69b4;
+}
+
+.card p {
+font-size: 18px;
+line-height: 1.8;
+color: #ffffff; 
+text-shadow: 0 0 5px #ffc0cb;
+margin: 5px 0;
+text-align: center;
+}
+
+.card b {
+color: #ffc0cb;
+font-size: 20px;
+text-shadow: 0 0 8px #ff69b4;
+}
+
+.card img {
+width: 100%;
+max-height: 250px;
+object-fit: cover;
+border-radius: 15px;
+margin: 0 auto 15px auto;
+border: 2px solid #ffc0cb;
+box-shadow: 0 0 15px rgba(255, 192, 203, 0.5);
+display: block !important;
+}
+
+/* SLIDER PARA SA 3 NA PICTURE LANG */
+.slider {
+  width: 100%;
+  height: 250px;
+  position: relative;
+  border-radius: 15px;
+  overflow: hidden;
+  border: 2px solid #ffc0cb;
+  box-shadow: 0 0 15px rgba(255, 192, 203, 0.5);
+  margin: 0 auto 15px auto;
+}
+
+.slider img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0;
+  animation: fade3 9s infinite linear;
+  border: none !important;
+  box-shadow: none !important;
+}
+
+.slider img:nth-child(1) { animation-delay: 0s; }
+.slider img:nth-child(2) { animation-delay: 3s; }
+.slider img:nth-child(3) { animation-delay: 6s; }
+
+@keyframes glitterMove {
+  0% { transform: translate(0, 0); }
+  100% { transform: translate(45px, 45px); }
+}
+
+@keyframes glowBg {
+  from { box-shadow: inset 0 0 70px 30px rgba(255, 192, 203, 0.3); }
+  to { box-shadow: inset 0 0 120px 60px rgba(255, 192, 203, 0.6); }
+}
+
+@keyframes textGlow {
+  from { text-shadow: 0 0 15px #ffc0cb, 0 0 30px #ff69b4; }
+  to { text-shadow: 0 0 25px #ffc0cb, 0 0 50px #ff1493, 0 0 75px #ff0080; }
+}
+
+@keyframes cardGlow {
+  0% { box-shadow: 0 0 30px #ffc0cb, 0 0 60px rgba(255, 192, 203, 0.5); }
+  50% { box-shadow: 0 0 30px #ff69b4, 0 0 60px rgba(255, 105, 180, 0.5); }
+  100% { box-shadow: 0 0 30px #ff1493, 0 0 60px rgba(255, 20, 147, 0.5); }
+}
+
+@keyframes bounce {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-15px); }
+}
+
+@keyframes fade3 {
+  0% { opacity: 0; }
+  10% { opacity: 1; }
+  33% { opacity: 1; }
+  40% { opacity: 0; }
+  100% { opacity: 0; }
+}
+
+</style>
+</head>
+<body>
+
+<h1>About Me</h1>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="about.html">About Me</a>
+<a href="contact.html">Contact Info</a>
+<a href="goals.html">My Goals</a>
+<a href="environment.html">My Environment</a>
+<a href="future.html">My Future Me</a>
+<a href="street.html">Street Photography</a>
+<a href="logo.html">My Logo</a>
+<a href="ty.html">Thank you</a>
+</nav>
+
+<hr>
+
+<div class="about-container">
+
+  <!-- BOX 1: ME -->
+  <div class="card">
+    <h2>ME</h2>
+    <div class="slider">
+      <img src="me4.jpg.jpg""" alt="Me">
+      <img src="me2.jpg.jpg"" alt="Me">
+      <img src="me3.jpg.jpg"" alt="Me">
+	 
+    </div>
+    <p>
+      <b>Full Name: Ghea Mae Lucas Balao</b><br>
+	  <b>Nickname: kikay</b><br>
+	  <b>Age:18</b><br>
+	  <b>Birthdate:september 15,2007</b><br>
+	  <b>Zodiac sign: Libra</b><br>
+	  <b>Status:Single</b><br>
+	  <b>Religion:Catholic</b><br>
+	  <b>My FAVIRITE's</b><br>
+	  <b>Animal(s):Bird & cat</b><br>
+    <b>Color:Pink,Black & White</b><br>
+       <b>Season: Both winter & summer</b><br>
+<b>Food: Chocolate </b><br>
+<b>Drink:Milo</b>
+<b>Book:Song books</b><br>
+<b><b>Fav song:Statue</b>
+<b>Flower:Tulips</b>
+<b>App:Fb,TikTok</b>
+<b>Holiday:Christmas & New year</b><br>
+<b>Flavor of ice cream: Chocolate,mango,avocado,keso</b><br>
+	   
+
+	  
+    </p>
+  </div>
+
+  <!-- BOX 2: FAMILY -->
+  <div class="card">
+    <h2>FAMILY</h2>
+    <img src="fam.jpg.jpg"" alt="My Family">
+    <p>
+      <b>My Inspiration</b><br>
+
+My family is one of the most important parts of my life because they are my source of love, support, and strength. The pictures represent my parents, my childhood memories, and the bond I share with my siblings. Even as time passes and we grow older, our connection remains strong. My family guides me, inspires me, and helps me become a better person. They are the reason why I keep striving to achieve my goals and succeed in life.
+    </p>
+  </div>
+
+  <!-- BOX 3: HOBBY -->
+  <div class="card">
+    <h2>HOBBY</h2>
+    <img src="me8.jpg.jpg"" alt="My Hobby">
+    <p>
+      <b>Things I Love To Do</b><br>
+      I love  dancing, singing and making my page look pretty. I enjoy doing things that make me happy.
+	  
+	 
+    </p>
+  </div>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Welcome to KIK'S SALON - Street Photography</title>
+<link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;700&display=swap" rel="stylesheet">
+<style>
+
+body::before {
+  content: "";
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-image: 
+    radial-gradient(circle, #ffc0cb 1.5px, transparent 1.5px),
+    radial-gradient(circle, #ffb6c1 1.5px, transparent 1.5px),
+    radial-gradient(circle, #ff69b4 1.5px, transparent 1.5px);
+  background-size: 45px 45px, 60px 60px, 35px 35px;
+  background-position: 0 0, 22px 22px, 12px 12px;
+  animation: glitterMove 8s linear infinite;
+  opacity: 0.7;
+  pointer-events: none;
+  z-index: 0;
+}
+
+body {
+background-color:#1a0a14;
+font-family: 'Quicksand', sans-serif;
+text-align: center;
+margin: 0;
+position: relative;
+min-height: 100vh;
+box-shadow: inset 0 0 150px 60px rgba(255, 192, 203, 0.4), inset 0 0 250px 100px rgba(255, 105, 180, 0.2);
+animation: glowBg 3s infinite alternate ease-in-out;
+}
+
+h1 {
+font-family: 'Quicksand', sans-serif;
+font-weight: bold;
+font-size: 2.5em;
+color:#ffc0cb;
+margin-top: 20px;
+text-shadow: 0 0 15px #ffc0cb, 0 0 30px #ff69b4, 0 0 45px #ff1493;
+position: relative;
+z-index: 1;
+animation: textGlow 2s infinite alternate ease-in-out;
+}
+
+nav {
+position: relative;
+z-index: 1;
+}
+
+nav a {
+text-decoration: none;
+color: #1a0a14;
+font-weight: bold;
+margin: 10px;
+padding: 8px 12px;
+border-radius: 12px;
+background-color: #ffc0cb !important;
+border: 2px solid #ff69b4;
+transition: 0.3s;
+position: relative;
+z-index: 1;
+box-shadow: 0 0 10px #ffc0cb, 0 0 20px #ffb6c1;
+}
+
+nav a:hover {
+background-color:#ff69b4 !important;
+color:#ffffff;
+box-shadow: 0 0 15px #ff69b4,0 0 25px #ff1493;
+transform: scale(1.05);
+}
+
+hr {
+border: 1px solid #ff69b4;
+box-shadow: 0 0 10px #ff69b4, 0 0 20px #ffc0cb;
+margin: 20px auto;
+max-width: 80%;
+position: relative;
+z-index: 1;
+}
+
+/* ✅ LAYOUT */
+.photo-main {
+display: flex;
+justify-content: center;
+margin: 30px auto;
+position: relative;
+z-index: 1;
+max-width: 700px;
+}
+
+.photo-small {
+display: flex;
+justify-content: center;
+gap: 25px;
+margin: 15px auto 30px auto;
+position: relative;
+z-index: 1;
+flex-wrap: wrap;
+}
+
+/* ✅ BOX SA BABA PINALIIT KO NA ✅ */
+.qa-section {
+display: flex;
+justify-content: center;
+margin: 30px auto;
+position: relative;
+z-index: 1;
+max-width: 600px; /* Pinaliit ko dito */
+}
+
+/* ✅ BOX DESIGN */
+.card {
+background-color:#2d1222 !important;
+border: 3px solid;
+border-radius:25px;
+width: 100%;
+padding:20px;
+animation: cardGlow 1.5s infinite alternate ease-in-out, bounce 1s infinite ease-in-out, borderColor 3s infinite linear;
+transition: all 0.3s ease;
+color: #e0e0e0;
+position: relative;
+overflow: hidden;
+cursor: pointer;
+}
+
+/* ✅ MALIIT NA BOX */
+.small-card {
+width: 220px !important;
+padding: 10px;
+}
+
+.card::before {
+  content: '';
+  position: absolute;
+  top: -2px;
+  left: -2px;
+  right: -2px;
+  bottom: -2px;
+  background: linear-gradient(45deg, #ffc0cb, #ff69b4, #ff1493, #ffc0cb);
+  border-radius: 25px;
+  z-index: -1;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.card:hover {
+transform: scale(1.03);
+border-color: transparent;
+box-shadow: 0 0 80px #ff69b4, 0 0 150px #ff1493, 0 0 100px #ff0080;
+}
+
+.card:hover::before {
+  opacity: 1;
+}
+
+.card h2 {
+color: #ffc0cb;
+font-size: 1.5rem;
+margin-bottom: 15px;
+text-shadow: 0 0 10px #ffc0cb, 0 0 20px #ff69b4;
+}
+
+.card p {
+font-size: 16px; /* Pinaliit ko konti font para di malaki */
+line-height: 1.6;
+color: #ffffff; 
+text-shadow: 0 0 5px #ffc0cb;
+margin: 5px 0;
+text-align: left;
+}
+
+.card b {
+color: #ffc0cb;
+font-size: 18px;
+text-shadow: 0 0 8px #ff69b4;
+}
+
+.card img {
+width: 100%;
+max-height: 350px;
+object-fit: cover;
+border-radius: 15px;
+margin: 0 auto 15px auto;
+border: 2px solid #ffc0cb;
+box-shadow: 0 0 15px rgba(255, 192, 203, 0.5);
+display: block !important;
+}
+
+.small-card img {
+max-height: 150px !important;
+}
+
+@keyframes glitterMove {
+  0% { transform: translate(0, 0); }
+  100% { transform: translate(45px, 45px); }
+}
+
+@keyframes glowBg {
+  from { box-shadow: inset 0 0 70px 30px rgba(255, 192, 203, 0.3); }
+  to { box-shadow: inset 0 0 120px 60px rgba(255, 105, 180, 0.6); }
+}
+
+@keyframes textGlow {
+  from { text-shadow: 0 0 15px #ffc0cb, 0 0 30px #ff69b4; }
+  to { text-shadow: 0 0 25px #ffc0cb, 0 0 50px #ff1493, 0 0 75px #ff0080; }
+}
+
+@keyframes cardGlow {
+  0% { box-shadow: 0 0 30px #ffc0cb, 0 0 60px rgba(255, 192, 203, 0.5); }
+  50% { box-shadow: 0 0 30px #ff69b4, 0 0 60px rgba(255, 105, 180, 0.5); }
+  100% { box-shadow: 0 0 30px #ff1493, 0 0 60px rgba(255, 20, 147, 0.5); }
+}
+
+@keyframes bounce {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+
+@keyframes borderColor {
+  0% { border-color: #ffc0cb; }
+  25% { border-color: #ff69b4; }
+  50% { border-color: #ff1493; }
+  75% { border-color: #ffb6c1; }
+  100% { border-color: #ffc0cb; }
+}
+
+</style>
+</head>
+<body>
+
+<h1>Street Photography</h1>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="about.html">About Me</a>
+<a href="contact.html">Contact Info</a>
+<a href="goals.html">My Goals</a>
+<a href="environment.html">My Environment</a>
+<a href="future.html">My Future Me</a>
+<a href="street.html">Street Photography</a>
+<a href="logo.html">My Logo</a>
+<a href="ty.html">Thank you</a>
+</nav>
+
+<hr>
+
+<!-- ✅ MALAKING BOX MAY PICTURE -->
+<div class="photo-main">
+  <div class="card">
+    <h2>MY PHOTOGRAPHY</h2>
+    <img src="picm.jpg.jpg"" alt="Main Photo">
+    <p>This image shows a simple moment of friendship and bonding in our everyday environment. We are standing along the street, talking, laughing, and enjoying snacks together. It reflects how small interactions with friends can bring happiness and strengthen relationships despite a busy day.</p>
+  </div>
+</div>
+
+<!-- ✅ 3 MALIIT NA PICTURE -->
+<div class="photo-small">
+  <div class="card small-card">
+    <img src="pic.jpg.jpg"" alt="Photo 1">
+  </div>
+  <div class="card small-card">
+    <img src="st2.jpg""" alt="Photo 2">
+  </div>
+  <div class="card small-card">
+    <img src="piv2.jpg.jpg"" alt="Photo 3">
+  </div>
+</div>
+
+<!-- ✅ BOX SA BABA PINALIIT NA ✅ -->
+<div class="qa-section">
+  <div class="card">
+    
+    <p><b>Q:</b> 1. What story does your photo tell?</p>
+    <p>The story that my photo tells is about a simple moment of friendship where three students are casually talking, laughing, and enjoying their drinks and snacks along the street, showing that even in the IT era, people still value real-life interaction and bonding.</p>
+
+    <p><b>Q:</b>2. Why did you choose this subject?</p>
+    <p>I chose this subject because it is very relatable to me as a student, since these kinds of moments happen in everyday life and they show genuine happiness even without anything special happening.</p>
+
+    <p><b>Q:</b>3. What elements such as lighting, composition, timing, & emotions make your photo effective?</p>
+    <p>The elements that make my photo effective are the natural lighting from the sun which makes the image bright and clear, the composition where the subjects are placed in a way that still shows the surroundings like the street leading toward them, the timing because I captured them in a candid moment while they were talking, and the emotions since their smiles and body language show that they are comfortable and enjoying each other’s company.</p>
+
+    <p><b>Q:</b>4. What challenges did you encounter while taking the photo?</p>
+    <p>While taking the photo, I encountered some challenges such as trying not to interrupt them so their actions would stay natural, and dealing with the background that has some distractions like wires and people passing by.</p>
+
+    <p><b>Q:</b>5. How can you improve your shot next time?</p>
+    <p>Next time, I can improve my shot by adjusting my angle to minimize distractions, focusing more on the subjects, and framing them better so they stand out more while still keeping the natural and candid feeling of the photo.</p>
+    
+  </div>
+</div>
+
+</body>
+</html>
